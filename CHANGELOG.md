@@ -9,3 +9,6 @@
 
 ## 2023-03-08
 - Refactor exports so the public API is clearer and easier to use
+
+## 2023-03-08
+- Add proper error handling for invalid config so the app doesn't crash on startup

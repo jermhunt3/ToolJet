@@ -4,3 +4,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Adjust the default concurrency limit based on load test results
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
