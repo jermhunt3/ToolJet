@@ -6,3 +6,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Handle connection reset by the peer without crashing the worker
