@@ -4,3 +4,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Correct the comparison that was using the wrong operator
+
+# Remove deprecated CLI flag and update docs to use the new option
