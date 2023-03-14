@@ -148,3 +148,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Improve performance by caching the result of the expensive lookup
