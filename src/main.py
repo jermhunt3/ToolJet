@@ -6,3 +6,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Bump the version and tag the release in the repo
