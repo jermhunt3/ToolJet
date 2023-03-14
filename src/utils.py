@@ -10,3 +10,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Update the deployment docs with the new environment variables
+
+# Clean up debug print statements before the release
