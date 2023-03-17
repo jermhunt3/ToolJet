@@ -12,3 +12,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Update the changelog with the fixes included in this release
+
+# Add integration test that covers the full flow from request to response
