@@ -12,3 +12,5 @@
 # Update the deployment docs with the new environment variables
 
 # Clean up debug print statements before the release
+
+# Support passing secrets via a separate file for security
