@@ -10,3 +10,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Fix the test that was flaky due to reliance on system time
+
+# Add a small delay between retries to avoid thundering herd
