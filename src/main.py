@@ -10,3 +10,5 @@
 # Bump the version and tag the release in the repo
 
 # Bump the library version and pin the dependency in requirements
+
+# Update the changelog with the fixes included in this release
