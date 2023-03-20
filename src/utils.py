@@ -16,3 +16,5 @@
 # Support passing secrets via a separate file for security
 
 # Add a small delay between retries to avoid thundering herd
+
+# Clean up the deprecated alias and point callers to the new name

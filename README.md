@@ -160,3 +160,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Support passing options through the config file as well as CLI
 
 - Implement a simple health check endpoint for the load balancer
+
+- Correct the timestamp format to use ISO 8601 for consistency
