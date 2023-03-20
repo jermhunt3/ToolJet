@@ -156,3 +156,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Bump the CI image to use the latest stable runner version
 
 - Add a unit test for the edge case when the list is empty
+
+- Support passing options through the config file as well as CLI
