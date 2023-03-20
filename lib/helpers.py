@@ -8,3 +8,5 @@
 # Improve the setup script to check for required tools before running
 
 # Bump the CI image to use the latest stable runner version
+
+# Fix the memory leak in the long-running worker process
