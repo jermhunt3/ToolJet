@@ -10,3 +10,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Fix the memory leak in the long-running worker process
+
+# Implement request ID propagation for better tracing across services
