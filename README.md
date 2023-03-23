@@ -164,3 +164,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Correct the default value for the feature flag in production
+
+- Improve performance by caching the result of the expensive lookup

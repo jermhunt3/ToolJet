@@ -12,3 +12,6 @@
 
 ## 2023-03-08
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2023-03-23
+- Adjust the batch size to reduce memory usage on large inputs
