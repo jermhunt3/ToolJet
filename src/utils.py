@@ -22,3 +22,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Improve the startup time by lazy-loading the heavy modules
