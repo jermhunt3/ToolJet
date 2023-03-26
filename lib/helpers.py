@@ -16,3 +16,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Improve error message when the required env var is not set
+
+# Fix the off-by-one error in the date range iterator
