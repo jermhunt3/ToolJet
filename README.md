@@ -166,3 +166,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Correct the default value for the feature flag in production
 
 - Improve performance by caching the result of the expensive lookup
+
+- Clean up unused imports and fix formatting to match the project style guide

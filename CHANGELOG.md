@@ -15,3 +15,6 @@
 
 ## 2023-03-23
 - Adjust the batch size to reduce memory usage on large inputs
+
+## 2023-03-26
+- Fix race condition in the cache that could return stale data under load
