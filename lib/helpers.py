@@ -14,3 +14,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Implement a simple health check endpoint for the load balancer
+
+# Improve error message when the required env var is not set
