@@ -26,3 +26,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Correct the default so it matches what the documentation says
+
+# Adjust the pool size to match the actual concurrency we need
