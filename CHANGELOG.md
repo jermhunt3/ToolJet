@@ -18,3 +18,6 @@
 
 ## 2023-03-26
 - Fix race condition in the cache that could return stale data under load
+
+## 2023-03-29
+- Improve the startup time by lazy-loading the heavy modules
