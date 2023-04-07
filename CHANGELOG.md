@@ -24,3 +24,6 @@
 
 ## 2023-04-07
 - Refactor the client to use async context manager for the session
+
+## 2023-04-07
+- Remove deprecated CLI flag and update docs to use the new option

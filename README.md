@@ -170,3 +170,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Support environment-specific overrides via separate config files
+
+- Remove the temporary debug endpoint before the release
