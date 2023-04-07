@@ -21,3 +21,6 @@
 
 ## 2023-03-29
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2023-04-07
+- Refactor the client to use async context manager for the session
