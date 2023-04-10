@@ -27,3 +27,6 @@
 
 ## 2023-04-07
 - Remove deprecated CLI flag and update docs to use the new option
+
+## 2023-04-10
+- Simplify the config merge logic so overrides are predictable

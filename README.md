@@ -172,3 +172,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Support environment-specific overrides via separate config files
 
 - Remove the temporary debug endpoint before the release
+
+- Add a small delay between retries to avoid thundering herd
