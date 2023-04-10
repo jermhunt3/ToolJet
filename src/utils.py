@@ -26,3 +26,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Support passing options through the config file as well as CLI
+
+# Handle the partial write case and retry the remaining bytes

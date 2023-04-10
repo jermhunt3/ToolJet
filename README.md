@@ -174,3 +174,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Remove the temporary debug endpoint before the release
 
 - Add a small delay between retries to avoid thundering herd
+
+- Clean up debug print statements before the release
