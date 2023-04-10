@@ -176,3 +176,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Add a small delay between retries to avoid thundering herd
 
 - Clean up debug print statements before the release
+
+- Update the deployment docs with the new environment variables
