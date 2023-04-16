@@ -28,3 +28,5 @@
 # Support passing options through the config file as well as CLI
 
 # Handle the partial write case and retry the remaining bytes
+
+# Support both YAML and JSON config formats for flexibility

@@ -14,3 +14,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Handle the redirect response and follow it to get the final resource

@@ -33,3 +33,6 @@
 
 ## 2023-04-10
 - Clean up the test fixtures and move shared data to a single file
+
+## 2023-04-16
+- Support passing options through the config file as well as CLI
