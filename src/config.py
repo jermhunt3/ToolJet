@@ -16,3 +16,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Handle the redirect response and follow it to get the final resource
+
+# Implement a simple health check endpoint for the load balancer
