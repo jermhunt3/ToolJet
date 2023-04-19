@@ -36,3 +36,6 @@
 
 ## 2023-04-16
 - Support passing options through the config file as well as CLI
+
+## 2023-04-19
+- Adjust the threshold so we only log when it's actually an issue

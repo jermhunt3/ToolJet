@@ -24,3 +24,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Remove redundant check that was already covered by the validator
