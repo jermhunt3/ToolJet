@@ -18,3 +18,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Implement a simple health check endpoint for the load balancer
+
+# Handle the partial write case and retry the remaining bytes

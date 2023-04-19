@@ -22,3 +22,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Improve error message when the required env var is not set
