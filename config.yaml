@@ -32,3 +32,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Bump the library version and pin the dependency in requirements
+
+# Fix incorrect type hint that was causing mypy to fail in CI
