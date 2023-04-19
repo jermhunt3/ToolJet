@@ -180,3 +180,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Update the deployment docs with the new environment variables
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Handle the case when the config file exists but is not readable
