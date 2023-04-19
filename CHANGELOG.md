@@ -39,3 +39,6 @@
 
 ## 2023-04-19
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2023-04-19
+- Improve the CLI help text so it's clear how to use each option
