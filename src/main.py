@@ -24,3 +24,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Improve error message when the required env var is not set
+
+# Fix bug where the parser would hang on malformed input

@@ -178,3 +178,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Clean up debug print statements before the release
 
 - Update the deployment docs with the new environment variables
+
+- Improve the startup time by lazy-loading the heavy modules

@@ -34,3 +34,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Fix the off-by-one error in the date range iterator
