@@ -30,3 +30,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Support both YAML and JSON config formats for flexibility
+
+# Refactor the helper to accept an optional callback for progress
