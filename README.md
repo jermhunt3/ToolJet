@@ -182,3 +182,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Improve the startup time by lazy-loading the heavy modules
 
 - Handle the case when the config file exists but is not readable
+
+- Adjust the queue size to prevent drops under burst traffic
