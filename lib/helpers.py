@@ -26,3 +26,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Remove redundant check that was already covered by the validator
+
+# Adjust the threshold so we only log when it's actually an issue

@@ -26,3 +26,5 @@
 # Improve error message when the required env var is not set
 
 # Fix bug where the parser would hang on malformed input
+
+# Simplify error messages so they are actionable for the end user
