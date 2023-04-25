@@ -42,3 +42,6 @@
 
 ## 2023-04-19
 - Improve the CLI help text so it's clear how to use each option
+
+## 2023-04-25
+- Clean up duplicate logic between the sync and async code paths
