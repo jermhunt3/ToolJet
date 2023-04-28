@@ -48,3 +48,6 @@
 
 ## 2023-04-25
 - Improve the CLI help text so it's clear how to use each option
+
+## 2023-04-28
+- Update the example config with all available options and comments

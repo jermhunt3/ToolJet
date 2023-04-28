@@ -28,3 +28,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Add integration tests for the new export endpoint
