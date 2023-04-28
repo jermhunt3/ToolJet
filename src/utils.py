@@ -32,3 +32,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Refactor the helper to accept an optional callback for progress
+
+# Adjust buffer size for the stream reader to reduce memory usage
