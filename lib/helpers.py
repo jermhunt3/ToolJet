@@ -34,3 +34,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Refactor the parser to use a proper state machine instead of regex

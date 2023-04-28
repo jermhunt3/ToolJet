@@ -34,3 +34,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Handle missing optional field in the response without raising
