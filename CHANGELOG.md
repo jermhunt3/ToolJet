@@ -51,3 +51,6 @@
 
 ## 2023-04-28
 - Update the example config with all available options and comments
+
+## 2023-04-28
+- Fix the memory leak in the long-running worker process
