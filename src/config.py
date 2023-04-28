@@ -22,3 +22,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Fix bug where the parser would hang on malformed input
