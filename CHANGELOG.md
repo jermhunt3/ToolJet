@@ -54,3 +54,6 @@
 
 ## 2023-04-28
 - Fix the memory leak in the long-running worker process
+
+## 2023-04-28
+- Improve the error recovery when the database connection is lost
