@@ -57,3 +57,6 @@
 
 ## 2023-04-28
 - Improve the error recovery when the database connection is lost
+
+## 2023-05-01
+- Implement a small in-memory cache for the config to avoid re-reading

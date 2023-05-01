@@ -38,3 +38,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Simplify the auth flow by using a single token source

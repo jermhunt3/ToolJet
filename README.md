@@ -188,3 +188,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Simplify the build script by using the same steps for dev and prod
 
 - Support optional config file path via env var for easier deployment
+
+- Support config reload without restart via SIGHUP or file watch
