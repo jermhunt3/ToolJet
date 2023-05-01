@@ -36,3 +36,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix the encoding issue when reading config files with non-ASCII
