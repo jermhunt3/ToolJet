@@ -42,3 +42,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Implement fallback to default value when config key is missing

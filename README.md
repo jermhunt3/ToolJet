@@ -190,3 +190,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Support optional config file path via env var for easier deployment
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Implement a small in-memory cache for the config to avoid re-reading
