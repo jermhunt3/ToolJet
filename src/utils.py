@@ -36,3 +36,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Handle missing optional field in the response without raising
+
+# Improve logging so we can trace requests through the pipeline in production
