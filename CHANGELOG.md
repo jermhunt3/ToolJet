@@ -60,3 +60,6 @@
 
 ## 2023-05-01
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2023-05-04
+- Simplify the validation flow by reusing the same schema
