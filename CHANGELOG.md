@@ -63,3 +63,6 @@
 
 ## 2023-05-04
 - Simplify the validation flow by reusing the same schema
+
+## 2023-05-04
+- Handle the partial write case and retry the remaining bytes
