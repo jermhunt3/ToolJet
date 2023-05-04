@@ -40,3 +40,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Simplify the auth flow by using a single token source
+
+# Implement retry logic for the API client when the remote returns 5xx
