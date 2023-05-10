@@ -28,3 +28,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Simplify error messages so they are actionable for the end user
+
+# Support loading config from multiple files with later overriding earlier
