@@ -66,3 +66,6 @@
 
 ## 2023-05-04
 - Handle the partial write case and retry the remaining bytes
+
+## 2023-05-10
+- Clean up duplicate logic between the sync and async code paths
