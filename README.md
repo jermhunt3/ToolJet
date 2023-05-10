@@ -192,3 +192,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Support config reload without restart via SIGHUP or file watch
 
 - Implement a small in-memory cache for the config to avoid re-reading
+
+- Fix the off-by-one error in the date range iterator
