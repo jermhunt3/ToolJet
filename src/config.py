@@ -26,3 +26,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Correct typo in the error message shown when validation fails
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
