@@ -32,3 +32,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Remove the temporary debug endpoint before the release
