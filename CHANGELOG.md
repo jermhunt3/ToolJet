@@ -69,3 +69,6 @@
 
 ## 2023-05-10
 - Clean up duplicate logic between the sync and async code paths
+
+## 2023-05-22
+- Improve performance by caching the result of the expensive lookup
