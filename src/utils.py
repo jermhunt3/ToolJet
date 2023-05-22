@@ -40,3 +40,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Adjust timeout and retry settings based on production observations
+
+# Bump version to 1.2.0 and add changelog entry for the new features
