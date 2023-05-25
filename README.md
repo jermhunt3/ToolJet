@@ -196,3 +196,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Fix the off-by-one error in the date range iterator
 
 - Support both YAML and JSON config formats for flexibility
+
+- Simplify the auth flow by using a single token source
