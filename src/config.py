@@ -30,3 +30,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Support both YAML and JSON config formats for flexibility
+
+# Improve logging so we can trace requests through the pipeline in production
