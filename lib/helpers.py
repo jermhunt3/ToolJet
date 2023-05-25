@@ -48,3 +48,5 @@
 # Add integration tests for the new export endpoint
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Correct the logic that determined whether to use cache or not
