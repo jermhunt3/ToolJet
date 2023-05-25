@@ -72,3 +72,6 @@
 
 ## 2023-05-22
 - Improve performance by caching the result of the expensive lookup
+
+## 2023-05-25
+- Refactor the data layer to separate read and write paths
