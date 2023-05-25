@@ -28,3 +28,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Support both YAML and JSON config formats for flexibility
