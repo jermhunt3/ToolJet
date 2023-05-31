@@ -75,3 +75,6 @@
 
 ## 2023-05-25
 - Refactor the data layer to separate read and write paths
+
+## 2023-05-31
+- Support both YAML and JSON config formats for flexibility
