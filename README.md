@@ -200,3 +200,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Simplify the auth flow by using a single token source
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Update the license file and add the new third-party notices

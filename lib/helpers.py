@@ -54,3 +54,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Remove the temporary debug endpoint before the release
