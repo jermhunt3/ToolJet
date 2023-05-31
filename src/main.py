@@ -34,3 +34,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Remove the temporary debug endpoint before the release
+
+# Add validation for the config schema before applying settings
