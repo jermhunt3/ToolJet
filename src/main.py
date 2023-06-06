@@ -38,3 +38,5 @@
 # Add validation for the config schema before applying settings
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Clean up the deprecated alias and point callers to the new name
