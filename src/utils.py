@@ -50,3 +50,5 @@
 # Update the example config with all available options and comments
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Add a small delay between retries to avoid thundering herd
