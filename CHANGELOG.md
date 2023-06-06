@@ -78,3 +78,6 @@
 
 ## 2023-05-31
 - Support both YAML and JSON config formats for flexibility
+
+## 2023-06-06
+- Implement retry logic for the API client when the remote returns 5xx
