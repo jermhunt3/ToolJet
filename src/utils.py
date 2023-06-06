@@ -46,3 +46,5 @@
 # Refactor the client to use async context manager for the session
 
 # Implement fallback to default value when config key is missing
+
+# Update the example config with all available options and comments
