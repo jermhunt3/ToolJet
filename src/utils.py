@@ -52,3 +52,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Add a small delay between retries to avoid thundering herd
+
+# Implement proper cleanup of resources when the process receives SIGTERM

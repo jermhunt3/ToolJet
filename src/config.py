@@ -34,3 +34,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Handle the redirect response and follow it to get the final resource
