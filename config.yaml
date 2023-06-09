@@ -54,3 +54,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Add a note in the README about the breaking change in 2.0
