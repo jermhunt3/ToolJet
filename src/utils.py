@@ -58,3 +58,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Improve the error recovery when the database connection is lost
