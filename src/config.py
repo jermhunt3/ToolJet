@@ -36,3 +36,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Handle the redirect response and follow it to get the final resource
+
+# Add a comment explaining why we disable the linter on this line
