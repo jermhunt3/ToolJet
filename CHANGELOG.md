@@ -84,3 +84,6 @@
 
 ## 2023-06-09
 - Correct the formula used for calculating the backoff delay
+
+## 2023-06-09
+- Clean up the deprecated alias and point callers to the new name
