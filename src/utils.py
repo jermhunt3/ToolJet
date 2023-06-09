@@ -54,3 +54,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Bump the CI image to use the latest stable runner version

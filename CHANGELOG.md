@@ -81,3 +81,6 @@
 
 ## 2023-06-06
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2023-06-09
+- Correct the formula used for calculating the backoff delay
