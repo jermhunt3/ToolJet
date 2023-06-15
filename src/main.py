@@ -42,3 +42,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Handle the partial write case and retry the remaining bytes
+
+# Support config reload without restart via SIGHUP or file watch

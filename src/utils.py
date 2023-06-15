@@ -64,3 +64,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Remove obsolete workaround now that the upstream bug is fixed
