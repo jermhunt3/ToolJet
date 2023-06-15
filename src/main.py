@@ -40,3 +40,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Handle the partial write case and retry the remaining bytes
