@@ -206,3 +206,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Support custom headers in the client for API key or auth tokens
 
 - Adjust the batch size to reduce memory usage on large inputs
+
+- Improve the setup script to check for required tools before running
