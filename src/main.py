@@ -44,3 +44,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Support both relative and absolute paths for the config file

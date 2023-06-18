@@ -60,3 +60,5 @@
 # Improve the setup script to check for required tools before running
 
 # Support custom headers in the client for API key or auth tokens
+
+# Fix issue where empty input was not validated before passing to the parser
