@@ -38,3 +38,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Add a comment explaining why we disable the linter on this line
+
+# Bump the library version and pin the dependency in requirements
