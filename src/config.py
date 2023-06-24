@@ -42,3 +42,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Correct typo in the error message shown when validation fails
+
+# Clean up duplicate logic between the sync and async code paths
