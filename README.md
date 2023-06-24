@@ -208,3 +208,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Improve the setup script to check for required tools before running
+
+- Bump the version and tag the release in the repo
