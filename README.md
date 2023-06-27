@@ -210,3 +210,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Improve the setup script to check for required tools before running
 
 - Bump the version and tag the release in the repo
+
+- Handle timeout gracefully and return a clear error to the caller

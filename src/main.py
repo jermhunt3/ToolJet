@@ -46,3 +46,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Support both relative and absolute paths for the config file
+
+# Improve logging so we can trace requests through the pipeline in production
