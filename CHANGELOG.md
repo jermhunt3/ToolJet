@@ -87,3 +87,6 @@
 
 ## 2023-06-09
 - Clean up the deprecated alias and point callers to the new name
+
+## 2023-06-30
+- Correct the docstring to match the actual behavior of the function

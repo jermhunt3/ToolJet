@@ -70,3 +70,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Bump the Docker base image to get the latest security patches
+
+# Support passing options through the config file as well as CLI

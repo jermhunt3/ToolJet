@@ -212,3 +212,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Bump the version and tag the release in the repo
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Update the changelog with the fixes included in this release
