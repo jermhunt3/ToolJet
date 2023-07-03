@@ -48,3 +48,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Simplify the config validation by using a declarative schema
+
+# Correct the default value for the feature flag in production
