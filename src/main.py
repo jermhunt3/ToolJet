@@ -48,3 +48,5 @@
 # Support both relative and absolute paths for the config file
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Improve error message when the required env var is not set
