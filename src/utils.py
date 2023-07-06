@@ -74,3 +74,5 @@
 # Support passing options through the config file as well as CLI
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Fix incorrect type hint that was causing mypy to fail in CI

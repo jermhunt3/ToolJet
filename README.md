@@ -214,3 +214,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Handle timeout gracefully and return a clear error to the caller
 
 - Update the changelog with the fixes included in this release
+
+- Remove the temporary debug endpoint before the release
