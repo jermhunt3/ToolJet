@@ -52,3 +52,5 @@
 # Correct the default value for the feature flag in production
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Add a note in the README about the breaking change in 2.0

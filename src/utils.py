@@ -72,3 +72,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Support passing options through the config file as well as CLI
+
+# Clean up the test fixtures and move shared data to a single file
