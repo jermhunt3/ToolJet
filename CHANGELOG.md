@@ -90,3 +90,6 @@
 
 ## 2023-06-30
 - Correct the docstring to match the actual behavior of the function
+
+## 2023-07-06
+- Update the deployment docs with the new environment variables
