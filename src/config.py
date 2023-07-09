@@ -54,3 +54,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Add a note in the README about the breaking change in 2.0
+
+# Refactor config loading into a separate module for better testability
