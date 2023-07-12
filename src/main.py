@@ -50,3 +50,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Improve error message when the required env var is not set
+
+# Clean up duplicate logic between the sync and async code paths
