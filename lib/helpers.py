@@ -68,3 +68,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Simplify the config validation by using a declarative schema
+
+# Fix issue where empty input was not validated before passing to the parser
