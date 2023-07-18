@@ -78,3 +78,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Correct the default value for the feature flag in production
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

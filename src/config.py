@@ -58,3 +58,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Add a comment explaining why we disable the linter on this line
+
+# Support passing secrets via a separate file for security
