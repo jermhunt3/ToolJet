@@ -220,3 +220,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Improve the default config so it works out of the box for dev
 
 - Improve the setup script to check for required tools before running
+
+- Refactor exports so the public API is clearer and easier to use

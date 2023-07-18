@@ -80,3 +80,5 @@
 # Correct the default value for the feature flag in production
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Support passing options through the config file as well as CLI

@@ -54,3 +54,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Refactor config loading into a separate module for better testability
+
+# Bump version to 1.2.0 and add changelog entry for the new features
