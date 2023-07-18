@@ -76,3 +76,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Support both relative and absolute paths for the config file

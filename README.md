@@ -218,3 +218,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Remove the temporary debug endpoint before the release
 
 - Improve the default config so it works out of the box for dev
+
+- Improve the setup script to check for required tools before running

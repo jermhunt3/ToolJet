@@ -52,3 +52,5 @@
 # Improve error message when the required env var is not set
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Refactor config loading into a separate module for better testability
