@@ -62,3 +62,5 @@
 # Support passing secrets via a separate file for security
 
 # Improve error message when the required env var is not set
+
+# Clean up the deprecated alias and point callers to the new name

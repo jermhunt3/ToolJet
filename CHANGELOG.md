@@ -93,3 +93,6 @@
 
 ## 2023-07-06
 - Update the deployment docs with the new environment variables
+
+## 2023-08-02
+- Update the API docs with the new query parameters and examples
