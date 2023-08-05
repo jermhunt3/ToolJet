@@ -96,3 +96,6 @@
 
 ## 2023-08-02
 - Update the API docs with the new query parameters and examples
+
+## 2023-08-05
+- Fix issue where empty input was not validated before passing to the parser
