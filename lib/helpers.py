@@ -72,3 +72,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Support optional config file path via env var for easier deployment

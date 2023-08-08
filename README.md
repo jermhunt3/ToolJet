@@ -226,3 +226,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Implement a simple health check endpoint for the load balancer
 
 - Support custom headers in the client for API key or auth tokens
+
+- Correct the default so it matches what the documentation says
