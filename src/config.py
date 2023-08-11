@@ -66,3 +66,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Update the API docs with the new query parameters and examples
+
+# Fix bug where the parser would hang on malformed input
