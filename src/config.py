@@ -64,3 +64,5 @@
 # Improve error message when the required env var is not set
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Update the API docs with the new query parameters and examples
