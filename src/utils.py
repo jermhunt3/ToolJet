@@ -84,3 +84,5 @@
 # Support passing options through the config file as well as CLI
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Adjust the batch size to reduce memory usage on large inputs

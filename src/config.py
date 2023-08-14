@@ -70,3 +70,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Support config reload without restart via SIGHUP or file watch
