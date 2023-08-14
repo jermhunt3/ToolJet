@@ -74,3 +74,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Support optional config file path via env var for easier deployment
+
+# Bump the version and tag the release in the repo
