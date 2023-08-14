@@ -86,3 +86,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Add a unit test for the edge case when the list is empty
