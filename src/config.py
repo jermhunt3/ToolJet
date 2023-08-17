@@ -76,3 +76,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Support both relative and absolute paths for the config file
+
+# Add integration test that covers the full flow from request to response
