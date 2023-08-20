@@ -232,3 +232,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Handle the partial write case and retry the remaining bytes
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Clean up debug print statements before the release
