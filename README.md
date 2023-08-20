@@ -234,3 +234,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Fix the ordering of middleware so auth runs before the handler
 
 - Clean up debug print statements before the release
+
+- Adjust the batch size to reduce memory usage on large inputs
