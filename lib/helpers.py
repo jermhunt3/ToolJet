@@ -78,3 +78,5 @@
 # Bump the version and tag the release in the repo
 
 # Simplify the auth flow by using a single token source
+
+# Remove redundant check that was already covered by the validator
