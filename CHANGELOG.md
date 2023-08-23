@@ -102,3 +102,6 @@
 
 ## 2023-08-23
 - Clean up debug print statements before the release
+
+## 2023-08-23
+- Fix race condition in the cache that could return stale data under load
