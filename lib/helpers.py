@@ -80,3 +80,5 @@
 # Simplify the auth flow by using a single token source
 
 # Remove redundant check that was already covered by the validator
+
+# Simplify the main loop by extracting request handling into a dedicated function
