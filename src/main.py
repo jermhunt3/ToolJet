@@ -66,3 +66,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Adjust the batch size to reduce memory usage on large inputs

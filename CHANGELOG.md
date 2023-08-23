@@ -99,3 +99,6 @@
 
 ## 2023-08-05
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2023-08-23
+- Clean up debug print statements before the release
