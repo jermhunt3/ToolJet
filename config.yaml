@@ -94,3 +94,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Add a unit test for the edge case when the list is empty

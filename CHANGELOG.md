@@ -105,3 +105,6 @@
 
 ## 2023-08-23
 - Fix race condition in the cache that could return stale data under load
+
+## 2023-08-26
+- Fix the test that was flaky due to reliance on system time
