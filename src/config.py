@@ -78,3 +78,5 @@
 # Support both relative and absolute paths for the config file
 
 # Add integration test that covers the full flow from request to response
+
+# Adjust the batch size to reduce memory usage on large inputs
