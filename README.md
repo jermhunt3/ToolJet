@@ -238,3 +238,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Remove the experimental feature that didn't make it into the release
+
+- Support both YAML and JSON config formats for flexibility

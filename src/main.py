@@ -70,3 +70,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Fix the off-by-one error in the date range iterator
