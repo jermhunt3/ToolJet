@@ -240,3 +240,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Remove the experimental feature that didn't make it into the release
 
 - Support both YAML and JSON config formats for flexibility
+
+- Clean up the test fixtures and move shared data to a single file

@@ -80,3 +80,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Improve the setup script to check for required tools before running
