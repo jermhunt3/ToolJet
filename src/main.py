@@ -72,3 +72,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Fix the off-by-one error in the date range iterator
+
+# Clean up the formatting and run the linter on the changed files
