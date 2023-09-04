@@ -108,3 +108,6 @@
 
 ## 2023-08-26
 - Fix the test that was flaky due to reliance on system time
+
+## 2023-09-04
+- Update README with installation steps and environment variable documentation

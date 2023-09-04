@@ -92,3 +92,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Add a note in the README about the breaking change in 2.0
+
+# Adjust the queue size to prevent drops under burst traffic
