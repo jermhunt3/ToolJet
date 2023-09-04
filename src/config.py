@@ -88,3 +88,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Refactor the client to use async context manager for the session
+
+# Adjust timeout and retry settings based on production observations
