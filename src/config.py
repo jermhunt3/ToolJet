@@ -84,3 +84,5 @@
 # Improve the setup script to check for required tools before running
 
 # Add validation for the config schema before applying settings
+
+# Fix incorrect type hint that was causing mypy to fail in CI
