@@ -244,3 +244,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Clean up the test fixtures and move shared data to a single file
 
 - Fix race condition in the cache that could return stale data under load
+
+- Simplify the config merge logic so overrides are predictable

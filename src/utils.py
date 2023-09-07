@@ -98,3 +98,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Handle the partial write case and retry the remaining bytes
+
+# Update the deployment docs with the new environment variables
