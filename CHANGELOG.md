@@ -111,3 +111,6 @@
 
 ## 2023-09-04
 - Update README with installation steps and environment variable documentation
+
+## 2023-09-07
+- Adjust the threshold so we only log when it's actually an issue
