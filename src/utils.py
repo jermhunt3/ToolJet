@@ -96,3 +96,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Clean up the TODO comments that were already addressed
+
+# Handle the partial write case and retry the remaining bytes
