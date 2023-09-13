@@ -114,3 +114,6 @@
 
 ## 2023-09-07
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2023-09-13
+- Refactor the parser to use a proper state machine instead of regex

@@ -246,3 +246,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Fix race condition in the cache that could return stale data under load
 
 - Simplify the config merge logic so overrides are predictable
+
+- Fix the ordering of middleware so auth runs before the handler
