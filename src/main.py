@@ -74,3 +74,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Clean up the formatting and run the linter on the changed files
+
+# Simplify the config merge logic so overrides are predictable

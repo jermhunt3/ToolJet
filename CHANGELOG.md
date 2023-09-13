@@ -117,3 +117,6 @@
 
 ## 2023-09-13
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2023-09-13
+- Handle missing optional field in the response without raising
