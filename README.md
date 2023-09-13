@@ -248,3 +248,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Simplify the config merge logic so overrides are predictable
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Update the contributing guide with the new review process
