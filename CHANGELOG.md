@@ -120,3 +120,6 @@
 
 ## 2023-09-13
 - Handle missing optional field in the response without raising
+
+## 2023-09-13
+- Add a small delay between retries to avoid thundering herd

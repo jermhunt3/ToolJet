@@ -76,3 +76,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Simplify the config merge logic so overrides are predictable
+
+# Adjust the pool size to match the actual concurrency we need
