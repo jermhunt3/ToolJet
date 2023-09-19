@@ -100,3 +100,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Update the deployment docs with the new environment variables
+
+# Clean up the deprecated alias and point callers to the new name

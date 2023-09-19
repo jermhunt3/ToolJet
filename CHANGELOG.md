@@ -123,3 +123,6 @@
 
 ## 2023-09-13
 - Add a small delay between retries to avoid thundering herd
+
+## 2023-09-19
+- Adjust timeout and retry settings based on production observations
