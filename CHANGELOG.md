@@ -126,3 +126,6 @@
 
 ## 2023-09-19
 - Adjust timeout and retry settings based on production observations
+
+## 2023-09-22
+- Clean up the test fixtures and move shared data to a single file
