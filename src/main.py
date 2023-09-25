@@ -82,3 +82,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Handle the redirect response and follow it to get the final resource
+
+# Remove obsolete workaround now that the upstream bug is fixed

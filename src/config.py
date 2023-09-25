@@ -104,3 +104,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Correct the comparison that was using the wrong operator
