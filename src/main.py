@@ -80,3 +80,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Handle the redirect response and follow it to get the final resource
