@@ -102,3 +102,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Simplify the config validation by using a declarative schema
+
+# Simplify the CLI by merging the two similar subcommands into one

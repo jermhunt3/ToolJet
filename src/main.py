@@ -78,3 +78,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Improve logging so we can trace requests through the pipeline in production

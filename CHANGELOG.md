@@ -129,3 +129,6 @@
 
 ## 2023-09-22
 - Clean up the test fixtures and move shared data to a single file
+
+## 2023-09-25
+- Correct the default path used when no config file is specified
