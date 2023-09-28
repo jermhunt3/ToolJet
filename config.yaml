@@ -116,3 +116,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Improve the setup script to check for required tools before running

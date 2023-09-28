@@ -254,3 +254,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Handle the partial write case and retry the remaining bytes
 
 - Simplify the config validation by using a declarative schema
+
+- Update dependencies and resolve compatibility warning from pytest
