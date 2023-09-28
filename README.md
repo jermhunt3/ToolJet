@@ -252,3 +252,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Update the contributing guide with the new review process
 
 - Handle the partial write case and retry the remaining bytes
+
+- Simplify the config validation by using a declarative schema

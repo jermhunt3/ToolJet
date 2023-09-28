@@ -92,3 +92,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Update the example config with all available options and comments
