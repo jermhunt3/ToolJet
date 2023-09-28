@@ -108,3 +108,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Add integration tests for the new export endpoint
+
+# Update the deployment docs with the new environment variables

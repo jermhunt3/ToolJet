@@ -114,3 +114,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Clean up the formatting and run the linter on the changed files
+
+# Clean up the test fixtures and move shared data to a single file
