@@ -106,3 +106,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Correct the comparison that was using the wrong operator
+
+# Add integration tests for the new export endpoint

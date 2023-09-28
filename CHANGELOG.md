@@ -132,3 +132,6 @@
 
 ## 2023-09-25
 - Correct the default path used when no config file is specified
+
+## 2023-09-28
+- Remove hardcoded credentials and move to env-based configuration
