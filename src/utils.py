@@ -104,3 +104,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Handle the duplicate key case by merging the values instead of failing
