@@ -84,3 +84,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Update the contributing guide with the new review process
