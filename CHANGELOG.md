@@ -135,3 +135,6 @@
 
 ## 2023-09-28
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2023-10-10
+- Handle the partial write case and retry the remaining bytes
