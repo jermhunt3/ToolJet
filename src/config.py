@@ -110,3 +110,5 @@
 # Add integration tests for the new export endpoint
 
 # Update the deployment docs with the new environment variables
+
+# Update the license file and add the new third-party notices
