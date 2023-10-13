@@ -256,3 +256,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Simplify the config validation by using a declarative schema
 
 - Update dependencies and resolve compatibility warning from pytest
+
+- Correct the docstring to match the actual behavior of the function

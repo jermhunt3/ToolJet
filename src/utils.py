@@ -108,3 +108,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Adjust timeout and retry settings based on production observations
+
+# Implement a simple metrics endpoint for Prometheus scraping
