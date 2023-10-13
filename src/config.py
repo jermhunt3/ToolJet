@@ -112,3 +112,5 @@
 # Update the deployment docs with the new environment variables
 
 # Update the license file and add the new third-party notices
+
+# Update the API docs with the new query parameters and examples
