@@ -258,3 +258,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Update dependencies and resolve compatibility warning from pytest
 
 - Correct the docstring to match the actual behavior of the function
+
+- Refactor the main entry point to make it easier to test
