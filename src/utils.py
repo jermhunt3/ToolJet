@@ -110,3 +110,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Handle connection reset by the peer without crashing the worker
