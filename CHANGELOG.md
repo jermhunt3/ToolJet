@@ -138,3 +138,6 @@
 
 ## 2023-10-10
 - Handle the partial write case and retry the remaining bytes
+
+## 2023-10-16
+- Support custom headers in the client for API key or auth tokens

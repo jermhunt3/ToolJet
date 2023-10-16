@@ -100,3 +100,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Remove the experimental feature that didn't make it into the release

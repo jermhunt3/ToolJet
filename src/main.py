@@ -86,3 +86,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Update the contributing guide with the new review process
+
+# Remove hardcoded credentials and move to env-based configuration
