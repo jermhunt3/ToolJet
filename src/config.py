@@ -114,3 +114,5 @@
 # Update the license file and add the new third-party notices
 
 # Update the API docs with the new query parameters and examples
+
+# Bump the version and tag the release in the repo
