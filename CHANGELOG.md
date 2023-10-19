@@ -141,3 +141,6 @@
 
 ## 2023-10-16
 - Support custom headers in the client for API key or auth tokens
+
+## 2023-10-19
+- Adjust log level for noisy messages that were filling the logs
