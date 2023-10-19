@@ -260,3 +260,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Correct the docstring to match the actual behavior of the function
 
 - Refactor the main entry point to make it easier to test
+
+- Implement a simple health check endpoint for the load balancer

@@ -116,3 +116,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Bump the version and tag the release in the repo
+
+# Implement a simple health check endpoint for the load balancer
