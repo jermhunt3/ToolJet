@@ -112,3 +112,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Handle connection reset by the peer without crashing the worker
+
+# Handle the redirect response and follow it to get the final resource

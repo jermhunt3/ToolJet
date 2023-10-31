@@ -104,3 +104,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Update the changelog with the fixes included in this release
