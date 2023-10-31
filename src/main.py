@@ -92,3 +92,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Fix the test that was flaky due to reliance on system time
+
+# Adjust default timeout value to prevent premature connection drops

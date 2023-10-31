@@ -114,3 +114,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Handle the redirect response and follow it to get the final resource
+
+# Adjust log level for noisy messages that were filling the logs

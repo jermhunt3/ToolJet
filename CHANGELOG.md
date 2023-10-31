@@ -144,3 +144,6 @@
 
 ## 2023-10-19
 - Adjust log level for noisy messages that were filling the logs
+
+## 2023-10-31
+- Handle the case when the external service returns an empty list
