@@ -262,3 +262,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Refactor the main entry point to make it easier to test
 
 - Implement a simple health check endpoint for the load balancer
+
+- Update the API docs with the new query parameters and examples
