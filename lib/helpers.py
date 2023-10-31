@@ -106,3 +106,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Update the changelog with the fixes included in this release
+
+# Bump dependency to get the security fix for the reported CVE
