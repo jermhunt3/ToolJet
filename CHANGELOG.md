@@ -150,3 +150,6 @@
 
 ## 2023-10-31
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2023-10-31
+- Implement retry logic for the API client when the remote returns 5xx

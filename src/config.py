@@ -118,3 +118,5 @@
 # Bump the version and tag the release in the repo
 
 # Implement a simple health check endpoint for the load balancer
+
+# Handle timeout gracefully and return a clear error to the caller
