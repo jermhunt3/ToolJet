@@ -147,3 +147,6 @@
 
 ## 2023-10-31
 - Handle the case when the external service returns an empty list
+
+## 2023-10-31
+- Add proper error handling for invalid config so the app doesn't crash on startup
