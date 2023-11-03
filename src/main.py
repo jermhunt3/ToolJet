@@ -94,3 +94,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Support passing options through the config file as well as CLI
