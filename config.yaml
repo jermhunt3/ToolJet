@@ -130,3 +130,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Correct the comparison that was using the wrong operator
+
+# Correct the logic that determined whether to use cache or not
