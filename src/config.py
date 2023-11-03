@@ -124,3 +124,5 @@
 # Simplify the auth flow by using a single token source
 
 # Support environment-specific overrides via separate config files
+
+# Improve the startup time by lazy-loading the heavy modules
