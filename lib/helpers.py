@@ -110,3 +110,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Add a unit test for the edge case when the list is empty
+
+# Add validation for the config schema before applying settings
