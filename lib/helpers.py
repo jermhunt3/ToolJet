@@ -112,3 +112,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Add validation for the config schema before applying settings
+
+# Remove redundant check that was already covered by the validator
