@@ -126,3 +126,5 @@
 # Support environment-specific overrides via separate config files
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Implement proper cleanup of resources when the process receives SIGTERM

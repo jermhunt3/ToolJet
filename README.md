@@ -264,3 +264,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Implement a simple health check endpoint for the load balancer
 
 - Update the API docs with the new query parameters and examples
+
+- Simplify the config merge logic so overrides are predictable

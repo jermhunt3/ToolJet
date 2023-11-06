@@ -156,3 +156,6 @@
 
 ## 2023-11-06
 - Support environment-specific overrides via separate config files
+
+## 2023-11-06
+- Remove the unused parameter that was left from an old refactor
