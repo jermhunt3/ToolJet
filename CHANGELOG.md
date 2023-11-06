@@ -153,3 +153,6 @@
 
 ## 2023-10-31
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2023-11-06
+- Support environment-specific overrides via separate config files
