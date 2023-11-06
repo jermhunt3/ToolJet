@@ -128,3 +128,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Improve the error recovery when the database connection is lost
