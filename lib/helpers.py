@@ -114,3 +114,5 @@
 # Add validation for the config schema before applying settings
 
 # Remove redundant check that was already covered by the validator
+
+# Handle missing optional field in the response without raising

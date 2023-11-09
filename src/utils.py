@@ -124,3 +124,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Support loading config from multiple files with later overriding earlier
+
+# Adjust the pool size to match the actual concurrency we need
