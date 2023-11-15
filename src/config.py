@@ -130,3 +130,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Improve the error recovery when the database connection is lost
+
+# Refactor error handling to use a custom exception hierarchy
