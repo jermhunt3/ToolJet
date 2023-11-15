@@ -126,3 +126,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Support custom headers in the client for API key or auth tokens
