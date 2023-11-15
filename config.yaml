@@ -140,3 +140,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Update the changelog with the fixes included in this release
