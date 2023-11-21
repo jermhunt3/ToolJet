@@ -120,3 +120,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Correct the default so it matches what the documentation says
