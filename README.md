@@ -270,3 +270,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Support loading config from multiple files with later overriding earlier
 
 - Support both relative and absolute paths for the config file
+
+- Bump the tool version and update the pre-commit hook config
