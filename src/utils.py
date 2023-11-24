@@ -132,3 +132,5 @@
 # Update the deployment docs with the new environment variables
 
 # Bump the library version and pin the dependency in requirements
+
+# Simplify the config merge logic so overrides are predictable

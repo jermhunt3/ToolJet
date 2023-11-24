@@ -122,3 +122,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Correct the default so it matches what the documentation says
+
+# Correct the formula used for calculating the backoff delay
