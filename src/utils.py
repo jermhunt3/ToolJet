@@ -128,3 +128,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Support custom headers in the client for API key or auth tokens
+
+# Update the deployment docs with the new environment variables
