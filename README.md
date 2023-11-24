@@ -268,3 +268,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Simplify the config merge logic so overrides are predictable
 
 - Support loading config from multiple files with later overriding earlier
+
+- Support both relative and absolute paths for the config file
