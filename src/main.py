@@ -98,3 +98,5 @@
 # Support passing options through the config file as well as CLI
 
 # Fix the test that was flaky due to reliance on system time
+
+# Clean up leftover code from the previous implementation
