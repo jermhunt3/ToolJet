@@ -134,3 +134,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Handle edge case when the response body is empty but status is 200

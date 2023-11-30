@@ -124,3 +124,5 @@
 # Correct the default so it matches what the documentation says
 
 # Correct the formula used for calculating the backoff delay
+
+# Improve performance by caching the result of the expensive lookup
