@@ -102,3 +102,5 @@
 # Clean up leftover code from the previous implementation
 
 # Implement fallback to default value when config key is missing
+
+# Remove obsolete workaround now that the upstream bug is fixed
