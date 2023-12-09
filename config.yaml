@@ -146,3 +146,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Improve error message when the required env var is not set
+
+# Clean up leftover code from the previous implementation

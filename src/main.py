@@ -104,3 +104,5 @@
 # Implement fallback to default value when config key is missing
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Adjust the batch size to reduce memory usage on large inputs
