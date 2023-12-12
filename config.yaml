@@ -150,3 +150,5 @@
 # Clean up leftover code from the previous implementation
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Clean up the commented-out code that was left from debugging

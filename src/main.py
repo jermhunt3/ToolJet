@@ -106,3 +106,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Remove the experimental feature that didn't make it into the release
