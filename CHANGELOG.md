@@ -162,3 +162,6 @@
 
 ## 2023-11-24
 - Support environment-specific overrides via separate config files
+
+## 2023-12-12
+- Support loading config from multiple files with later overriding earlier

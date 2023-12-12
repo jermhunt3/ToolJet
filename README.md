@@ -276,3 +276,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Fix the ordering of middleware so auth runs before the handler
 
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+- Support config reload without restart via SIGHUP or file watch
