@@ -138,3 +138,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Correct the formula used for calculating the backoff delay
+
+# Fix the ordering of middleware so auth runs before the handler

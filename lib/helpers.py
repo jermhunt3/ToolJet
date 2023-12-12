@@ -128,3 +128,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Simplify error messages so they are actionable for the end user
+
+# Simplify the build script by using the same steps for dev and prod
