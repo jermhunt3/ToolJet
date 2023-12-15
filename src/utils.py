@@ -140,3 +140,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Improve error message when the required env var is not set
