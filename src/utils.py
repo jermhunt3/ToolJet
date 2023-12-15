@@ -138,3 +138,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Refactor error handling to use a custom exception hierarchy
