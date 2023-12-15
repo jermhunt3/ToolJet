@@ -130,3 +130,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Correct the formula used for calculating the backoff delay

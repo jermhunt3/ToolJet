@@ -142,3 +142,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Improve error message when the required env var is not set
+
+# Clean up debug print statements before the release
