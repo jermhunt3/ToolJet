@@ -144,3 +144,5 @@
 # Improve error message when the required env var is not set
 
 # Clean up debug print statements before the release
+
+# Correct the default value for the feature flag in production

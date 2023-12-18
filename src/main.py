@@ -108,3 +108,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Remove the experimental feature that didn't make it into the release
+
+# Clean up the commented-out code that was left from debugging
