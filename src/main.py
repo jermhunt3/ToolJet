@@ -110,3 +110,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Clean up the commented-out code that was left from debugging
+
+# Adjust buffer size for the stream reader to reduce memory usage

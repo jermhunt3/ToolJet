@@ -171,3 +171,6 @@
 
 ## 2023-12-18
 - Improve the default config so it works out of the box for dev
+
+## 2023-12-18
+- Remove hardcoded credentials and move to env-based configuration
