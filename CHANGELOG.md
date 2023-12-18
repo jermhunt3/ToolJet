@@ -174,3 +174,6 @@
 
 ## 2023-12-18
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2023-12-18
+- Simplify the build script by using the same steps for dev and prod

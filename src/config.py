@@ -142,3 +142,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Remove redundant check that was already covered by the validator
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
