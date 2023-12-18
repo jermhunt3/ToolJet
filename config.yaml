@@ -152,3 +152,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Clean up the commented-out code that was left from debugging
+
+# Add a comment explaining why we disable the linter on this line

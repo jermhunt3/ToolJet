@@ -132,3 +132,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Correct the formula used for calculating the backoff delay
+
+# Refactor the main entry point to make it easier to test
