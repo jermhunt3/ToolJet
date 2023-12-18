@@ -165,3 +165,6 @@
 
 ## 2023-12-12
 - Support loading config from multiple files with later overriding earlier
+
+## 2023-12-18
+- Update README with installation steps and environment variable documentation
