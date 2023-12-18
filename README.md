@@ -278,3 +278,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Bump version to 1.2.0 and add changelog entry for the new features
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Implement proper backoff with jitter for the retry logic

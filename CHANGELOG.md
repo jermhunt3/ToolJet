@@ -168,3 +168,6 @@
 
 ## 2023-12-18
 - Update README with installation steps and environment variable documentation
+
+## 2023-12-18
+- Improve the default config so it works out of the box for dev
