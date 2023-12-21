@@ -144,3 +144,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Handle the case when the config file exists but is not readable

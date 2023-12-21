@@ -280,3 +280,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Support config reload without restart via SIGHUP or file watch
 
 - Implement proper backoff with jitter for the retry logic
+
+- Support config reload without restart via SIGHUP or file watch
