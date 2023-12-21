@@ -136,3 +136,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Support custom headers in the client for API key or auth tokens
+
+# Correct the comparison that was using the wrong operator

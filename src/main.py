@@ -116,3 +116,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Adjust the default concurrency limit based on load test results
+
+# Remove obsolete workaround now that the upstream bug is fixed
