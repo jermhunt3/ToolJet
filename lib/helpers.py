@@ -134,3 +134,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Refactor the main entry point to make it easier to test
+
+# Support custom headers in the client for API key or auth tokens
