@@ -148,3 +148,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Handle the case when the external service returns an empty list

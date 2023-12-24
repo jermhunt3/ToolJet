@@ -282,3 +282,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Implement proper backoff with jitter for the retry logic
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Simplify the build script by using the same steps for dev and prod
