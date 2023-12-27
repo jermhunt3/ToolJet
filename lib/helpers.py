@@ -138,3 +138,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Correct the comparison that was using the wrong operator
+
+# Adjust timeout and retry settings based on production observations
