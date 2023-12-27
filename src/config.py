@@ -150,3 +150,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Handle the case when the external service returns an empty list
+
+# Refactor the main entry point to make it easier to test
