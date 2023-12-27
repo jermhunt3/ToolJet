@@ -118,3 +118,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Support both relative and absolute paths for the config file
