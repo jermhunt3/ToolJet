@@ -152,3 +152,5 @@
 # Handle the case when the external service returns an empty list
 
 # Refactor the main entry point to make it easier to test
+
+# Fix bug where the parser would hang on malformed input
