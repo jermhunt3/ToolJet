@@ -120,3 +120,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Support both relative and absolute paths for the config file
+
+# Refactor the client to use async context manager for the session

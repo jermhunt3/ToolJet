@@ -286,3 +286,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Simplify the build script by using the same steps for dev and prod
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Correct the default so it matches what the documentation says
