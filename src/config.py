@@ -154,3 +154,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Fix bug where the parser would hang on malformed input
+
+# Support optional config file path via env var for easier deployment

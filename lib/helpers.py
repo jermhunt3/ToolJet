@@ -142,3 +142,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Improve test coverage for the helpers module to above 90%
+
+# Handle the case when the external service returns an empty list

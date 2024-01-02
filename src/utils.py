@@ -150,3 +150,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Update documentation to reflect the new API and usage examples
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
