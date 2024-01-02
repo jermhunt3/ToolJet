@@ -177,3 +177,6 @@
 
 ## 2023-12-18
 - Simplify the build script by using the same steps for dev and prod
+
+## 2024-01-02
+- Handle the case when the config file exists but is not readable
