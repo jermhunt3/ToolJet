@@ -144,3 +144,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Handle the case when the external service returns an empty list
+
+# Handle the case when the external service returns an empty list
