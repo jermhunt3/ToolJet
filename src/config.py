@@ -156,3 +156,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Support optional config file path via env var for easier deployment
+
+# Clean up the formatting and run the linter on the changed files

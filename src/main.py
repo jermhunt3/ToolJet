@@ -122,3 +122,5 @@
 # Support both relative and absolute paths for the config file
 
 # Refactor the client to use async context manager for the session
+
+# Adjust the batch size to reduce memory usage on large inputs
