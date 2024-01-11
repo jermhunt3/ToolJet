@@ -158,3 +158,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Clean up the formatting and run the linter on the changed files
+
+# Fix the encoding issue when reading config files with non-ASCII
