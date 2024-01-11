@@ -180,3 +180,6 @@
 
 ## 2024-01-02
 - Handle the case when the config file exists but is not readable
+
+## 2024-01-11
+- Refactor the helper to accept an optional callback for progress
