@@ -152,3 +152,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Bump the library version and pin the dependency in requirements
+
+# Improve the startup time by lazy-loading the heavy modules

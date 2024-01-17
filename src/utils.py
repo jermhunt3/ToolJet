@@ -156,3 +156,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Handle the case when the config file exists but is not readable
