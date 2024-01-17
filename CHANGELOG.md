@@ -186,3 +186,6 @@
 
 ## 2024-01-11
 - Fix bug where the parser would hang on malformed input
+
+## 2024-01-17
+- Correct the docstring to match the actual behavior of the function
