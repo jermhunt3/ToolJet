@@ -290,3 +290,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Correct the default so it matches what the documentation says
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Simplify error messages so they are actionable for the end user
