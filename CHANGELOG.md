@@ -189,3 +189,6 @@
 
 ## 2024-01-17
 - Correct the docstring to match the actual behavior of the function
+
+## 2024-01-17
+- Handle missing optional field in the response without raising

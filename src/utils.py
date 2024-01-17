@@ -154,3 +154,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Update the API docs with the new query parameters and examples
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
