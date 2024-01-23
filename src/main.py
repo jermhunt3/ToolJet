@@ -126,3 +126,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Handle the partial write case and retry the remaining bytes
+
+# Update the example config with all available options and comments
