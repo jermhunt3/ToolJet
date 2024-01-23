@@ -162,3 +162,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Bump the library version and pin the dependency in requirements
