@@ -162,3 +162,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Support both relative and absolute paths for the config file
+
+# Fix bug where the parser would hang on malformed input

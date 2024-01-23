@@ -154,3 +154,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Improve the default config so it works out of the box for dev
