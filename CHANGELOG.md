@@ -195,3 +195,6 @@
 
 ## 2024-01-29
 - Clean up debug print statements before the release
+
+## 2024-01-29
+- Remove obsolete workaround now that the upstream bug is fixed
