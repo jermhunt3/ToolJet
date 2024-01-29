@@ -162,3 +162,5 @@
 # Handle the case when the external service returns an empty list
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Fix bug where the parser would hang on malformed input

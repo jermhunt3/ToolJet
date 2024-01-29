@@ -130,3 +130,5 @@
 # Update the example config with all available options and comments
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Handle the duplicate key case by merging the values instead of failing
