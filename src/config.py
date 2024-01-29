@@ -164,3 +164,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Bump the library version and pin the dependency in requirements
+
+# Clean up leftover code from the previous implementation

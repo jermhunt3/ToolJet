@@ -128,3 +128,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Update the example config with all available options and comments
+
+# Remove the deprecated wrapper and use the library API directly

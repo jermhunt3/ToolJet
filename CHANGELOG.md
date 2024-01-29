@@ -192,3 +192,6 @@
 
 ## 2024-01-17
 - Handle missing optional field in the response without raising
+
+## 2024-01-29
+- Clean up debug print statements before the release
