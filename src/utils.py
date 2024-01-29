@@ -160,3 +160,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Handle the case when the external service returns an empty list
+
+# Remove deprecated CLI flag and update docs to use the new option
