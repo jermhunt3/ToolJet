@@ -158,3 +158,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Support passing secrets via a separate file for security
