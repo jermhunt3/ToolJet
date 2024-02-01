@@ -132,3 +132,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Refactor error handling to use a custom exception hierarchy
