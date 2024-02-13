@@ -134,3 +134,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Improve test coverage for the helpers module to above 90%

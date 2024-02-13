@@ -201,3 +201,6 @@
 
 ## 2024-02-01
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2024-02-13
+- Refactor utils to use a single source of truth for default values
