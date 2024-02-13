@@ -168,3 +168,5 @@
 # Clean up leftover code from the previous implementation
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Adjust default timeout value to prevent premature connection drops
