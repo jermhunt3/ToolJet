@@ -160,3 +160,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Support passing secrets via a separate file for security
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
