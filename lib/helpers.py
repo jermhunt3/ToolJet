@@ -166,3 +166,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Update the example config with all available options and comments
+
+# Fix incorrect type hint that was causing mypy to fail in CI

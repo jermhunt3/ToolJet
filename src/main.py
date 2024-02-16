@@ -138,3 +138,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Remove redundant check that was already covered by the validator
