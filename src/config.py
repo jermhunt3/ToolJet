@@ -170,3 +170,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Clean up unused imports and fix formatting to match the project style guide
