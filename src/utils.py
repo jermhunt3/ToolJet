@@ -164,3 +164,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Fix bug where the parser would hang on malformed input
+
+# Correct the timestamp format to use ISO 8601 for consistency
