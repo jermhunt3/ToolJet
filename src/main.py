@@ -140,3 +140,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Remove redundant check that was already covered by the validator
+
+# Clean up the formatting and run the linter on the changed files

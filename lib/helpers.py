@@ -168,3 +168,5 @@
 # Update the example config with all available options and comments
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Handle missing optional field in the response without raising

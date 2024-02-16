@@ -204,3 +204,6 @@
 
 ## 2024-02-13
 - Refactor utils to use a single source of truth for default values
+
+## 2024-02-16
+- Fix the test that was flaky due to reliance on system time
