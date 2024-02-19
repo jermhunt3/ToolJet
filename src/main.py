@@ -144,3 +144,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Handle the case when the config file exists but is not readable
+
+# Implement proper cleanup of resources when the process receives SIGTERM
