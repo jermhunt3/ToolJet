@@ -166,3 +166,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Add a smoke test that runs in CI to catch obvious regressions

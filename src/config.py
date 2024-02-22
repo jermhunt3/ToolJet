@@ -174,3 +174,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Adjust the default concurrency limit based on load test results
+
+# Bump version to 1.2.0 and add changelog entry for the new features
