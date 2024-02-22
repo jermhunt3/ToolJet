@@ -207,3 +207,6 @@
 
 ## 2024-02-16
 - Fix the test that was flaky due to reliance on system time
+
+## 2024-02-22
+- Add proper error handling for invalid config so the app doesn't crash on startup

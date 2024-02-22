@@ -146,3 +146,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Improve the CLI help text so it's clear how to use each option

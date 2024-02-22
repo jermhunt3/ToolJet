@@ -168,3 +168,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Update the deployment docs with the new environment variables
