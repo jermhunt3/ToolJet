@@ -298,3 +298,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Adjust the pool size to match the actual concurrency we need
 
 - Correct the default path used when no config file is specified
+
+- Bump the CI image to use the latest stable runner version

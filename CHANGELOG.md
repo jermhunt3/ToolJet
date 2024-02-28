@@ -213,3 +213,6 @@
 
 ## 2024-02-22
 - Fix the test that was flaky due to reliance on system time
+
+## 2024-02-28
+- Fix the memory leak in the long-running worker process
