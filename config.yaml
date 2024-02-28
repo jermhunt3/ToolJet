@@ -174,3 +174,5 @@
 # Implement fallback to default value when config key is missing
 
 # Bump the version and tag the release in the repo
+
+# Handle the duplicate key case by merging the values instead of failing
