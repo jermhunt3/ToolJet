@@ -172,3 +172,5 @@
 # Update the deployment docs with the new environment variables
 
 # Correct the default value for the feature flag in production
+
+# Simplify the dependency injection so it's easier to mock in tests

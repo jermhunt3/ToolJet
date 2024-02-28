@@ -174,3 +174,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Improve the CLI help text so it's clear how to use each option
