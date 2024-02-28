@@ -170,3 +170,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Update the deployment docs with the new environment variables
+
+# Correct the default value for the feature flag in production
