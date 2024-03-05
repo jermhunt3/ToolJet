@@ -176,3 +176,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Refactor the helper to accept an optional callback for progress
