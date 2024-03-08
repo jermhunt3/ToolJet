@@ -178,3 +178,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Add a unit test for the edge case when the list is empty
