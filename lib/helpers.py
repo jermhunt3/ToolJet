@@ -178,3 +178,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Refactor the helper to accept an optional callback for progress
+
+# Fix the off-by-one error in the date range iterator
