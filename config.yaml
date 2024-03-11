@@ -176,3 +176,5 @@
 # Bump the version and tag the release in the repo
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Improve error message when the required env var is not set

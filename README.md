@@ -300,3 +300,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Correct the default path used when no config file is specified
 
 - Bump the CI image to use the latest stable runner version
+
+- Implement a simple health check endpoint for the load balancer
