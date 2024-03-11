@@ -180,3 +180,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Add a unit test for the edge case when the list is empty
+
+# Bump the tool version and update the pre-commit hook config
