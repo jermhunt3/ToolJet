@@ -216,3 +216,6 @@
 
 ## 2024-02-28
 - Fix the memory leak in the long-running worker process
+
+## 2024-03-11
+- Bump the Docker base image to get the latest security patches

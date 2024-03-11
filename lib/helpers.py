@@ -182,3 +182,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Update the changelog with the fixes included in this release
+
+# Correct the default path used when no config file is specified
