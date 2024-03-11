@@ -219,3 +219,6 @@
 
 ## 2024-03-11
 - Bump the Docker base image to get the latest security patches
+
+## 2024-03-11
+- Handle connection reset by the peer without crashing the worker
