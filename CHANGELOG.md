@@ -222,3 +222,6 @@
 
 ## 2024-03-11
 - Handle connection reset by the peer without crashing the worker
+
+## 2024-03-14
+- Clean up the formatting and run the linter on the changed files
