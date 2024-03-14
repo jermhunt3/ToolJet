@@ -180,3 +180,5 @@
 # Support passing options through the config file as well as CLI
 
 # Improve the default config so it works out of the box for dev
+
+# Support both relative and absolute paths for the config file
