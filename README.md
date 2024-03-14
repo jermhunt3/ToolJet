@@ -302,3 +302,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Bump the CI image to use the latest stable runner version
 
 - Implement a simple health check endpoint for the load balancer
+
+- Add a smoke test that runs in CI to catch obvious regressions
