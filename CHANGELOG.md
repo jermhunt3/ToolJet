@@ -225,3 +225,6 @@
 
 ## 2024-03-14
 - Clean up the formatting and run the linter on the changed files
+
+## 2024-03-14
+- Clean up the deprecated alias and point callers to the new name
