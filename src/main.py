@@ -152,3 +152,5 @@
 # Clean up leftover code from the previous implementation
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Update documentation to reflect the new API and usage examples
