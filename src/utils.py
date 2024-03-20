@@ -184,3 +184,5 @@
 # Support both relative and absolute paths for the config file
 
 # Add a small delay between retries to avoid thundering herd
+
+# Improve logging so we can trace requests through the pipeline in production
