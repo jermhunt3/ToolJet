@@ -184,3 +184,5 @@
 # Update the changelog with the fixes included in this release
 
 # Correct the default path used when no config file is specified
+
+# Handle edge case when the response body is empty but status is 200

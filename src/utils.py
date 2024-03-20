@@ -182,3 +182,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Support both relative and absolute paths for the config file
+
+# Add a small delay between retries to avoid thundering herd
