@@ -154,3 +154,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Update documentation to reflect the new API and usage examples
+
+# Fix issue where empty input was not validated before passing to the parser
