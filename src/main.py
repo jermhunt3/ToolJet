@@ -156,3 +156,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Handle edge case when the response body is empty but status is 200
