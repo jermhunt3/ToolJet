@@ -231,3 +231,6 @@
 
 ## 2024-03-14
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2024-04-01
+- Correct the formula used for calculating the backoff delay
