@@ -306,3 +306,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Add a smoke test that runs in CI to catch obvious regressions
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Refactor error handling to use a custom exception hierarchy
