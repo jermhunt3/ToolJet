@@ -188,3 +188,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Clean up the commented-out code that was left from debugging
+
+# Refactor exports so the public API is clearer and easier to use
