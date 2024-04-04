@@ -194,3 +194,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Correct the default so it matches what the documentation says
+
+# Add a comment explaining why we disable the linter on this line
