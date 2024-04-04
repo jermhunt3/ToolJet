@@ -308,3 +308,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Handle timeout gracefully and return a clear error to the caller
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Clean up the TODO comments that were already addressed
