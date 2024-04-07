@@ -234,3 +234,6 @@
 
 ## 2024-04-01
 - Correct the formula used for calculating the backoff delay
+
+## 2024-04-07
+- Correct the default value for the feature flag in production
