@@ -190,3 +190,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Refactor error handling to use a custom exception hierarchy
