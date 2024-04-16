@@ -310,3 +310,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Refactor error handling to use a custom exception hierarchy
 
 - Clean up the TODO comments that were already addressed
+
+- Fix issue where empty input was not validated before passing to the parser

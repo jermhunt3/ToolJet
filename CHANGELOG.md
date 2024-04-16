@@ -237,3 +237,6 @@
 
 ## 2024-04-07
 - Correct the default value for the feature flag in production
+
+## 2024-04-16
+- Clean up leftover code from the previous implementation

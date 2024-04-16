@@ -198,3 +198,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Support loading config from multiple files with later overriding earlier
+
+# Simplify the build script by using the same steps for dev and prod
