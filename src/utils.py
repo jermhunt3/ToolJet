@@ -190,3 +190,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Improve error message when the required env var is not set
+
+# Clean up unused imports and fix formatting to match the project style guide
