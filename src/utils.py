@@ -192,3 +192,5 @@
 # Improve error message when the required env var is not set
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Add a small delay between retries to avoid thundering herd
