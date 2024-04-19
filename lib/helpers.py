@@ -202,3 +202,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Fix the memory leak in the long-running worker process
+
+# Remove the deprecated wrapper and use the library API directly
