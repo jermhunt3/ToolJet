@@ -240,3 +240,6 @@
 
 ## 2024-04-16
 - Clean up leftover code from the previous implementation
+
+## 2024-04-22
+- Fix the encoding issue when reading config files with non-ASCII
