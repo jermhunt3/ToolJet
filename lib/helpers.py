@@ -206,3 +206,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Handle the case when the config file exists but is not readable
+
+# Remove the feature flag now that the feature is fully rolled out
