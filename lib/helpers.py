@@ -204,3 +204,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Handle the case when the config file exists but is not readable

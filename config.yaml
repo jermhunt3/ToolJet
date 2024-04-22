@@ -192,3 +192,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Fix the encoding issue when reading config files with non-ASCII
