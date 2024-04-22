@@ -243,3 +243,6 @@
 
 ## 2024-04-22
 - Fix the encoding issue when reading config files with non-ASCII
+
+## 2024-04-22
+- Implement retry logic for the API client when the remote returns 5xx
