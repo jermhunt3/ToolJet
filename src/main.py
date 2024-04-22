@@ -164,3 +164,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Add a note in the README about the breaking change in 2.0
+
+# Support loading config from multiple files with later overriding earlier
