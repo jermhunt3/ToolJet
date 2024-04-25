@@ -314,3 +314,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Fix issue where empty input was not validated before passing to the parser
 
 - Support optional config file path via env var for easier deployment
+
+- Clean up the TODO comments that were already addressed

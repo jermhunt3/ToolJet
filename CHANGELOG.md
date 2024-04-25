@@ -246,3 +246,6 @@
 
 ## 2024-04-22
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2024-04-25
+- Clean up duplicate logic between the sync and async code paths
