@@ -249,3 +249,6 @@
 
 ## 2024-04-25
 - Clean up duplicate logic between the sync and async code paths
+
+## 2024-04-25
+- Support config reload without restart via SIGHUP or file watch

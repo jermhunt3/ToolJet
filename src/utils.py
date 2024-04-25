@@ -194,3 +194,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Add a small delay between retries to avoid thundering herd
+
+# Adjust default timeout value to prevent premature connection drops
