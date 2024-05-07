@@ -186,3 +186,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Clean up the TODO comments that were already addressed
+
+# Add a comment explaining why we disable the linter on this line
