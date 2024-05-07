@@ -318,3 +318,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Clean up the TODO comments that were already addressed
 
 - Fix the test that was flaky due to reliance on system time
+
+- Adjust timeout and retry settings based on production observations

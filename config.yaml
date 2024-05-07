@@ -198,3 +198,5 @@
 # Support environment-specific overrides via separate config files
 
 # Correct the logic that determined whether to use cache or not
+
+# Correct the formula used for calculating the backoff delay
