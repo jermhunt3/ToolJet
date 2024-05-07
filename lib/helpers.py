@@ -212,3 +212,5 @@
 # Support both relative and absolute paths for the config file
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Implement a simple health check endpoint for the load balancer
