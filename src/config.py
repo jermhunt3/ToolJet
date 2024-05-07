@@ -188,3 +188,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Add a comment explaining why we disable the linter on this line
+
+# Fix the encoding issue when reading config files with non-ASCII
