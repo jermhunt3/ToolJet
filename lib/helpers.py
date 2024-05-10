@@ -214,3 +214,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Implement a simple health check endpoint for the load balancer
+
+# Fix bug where the parser would hang on malformed input
