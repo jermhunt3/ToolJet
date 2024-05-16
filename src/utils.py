@@ -200,3 +200,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Support environment-specific overrides via separate config files
+
+# Update README with installation steps and environment variable documentation

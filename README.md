@@ -320,3 +320,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Fix the test that was flaky due to reliance on system time
 
 - Adjust timeout and retry settings based on production observations
+
+- Adjust the pool size to match the actual concurrency we need
