@@ -202,3 +202,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Improve the default config so it works out of the box for dev
