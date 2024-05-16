@@ -202,3 +202,5 @@
 # Support environment-specific overrides via separate config files
 
 # Update README with installation steps and environment variable documentation
+
+# Add a comment explaining why we disable the linter on this line

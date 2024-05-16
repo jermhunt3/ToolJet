@@ -190,3 +190,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Fix bug where the parser would hang on malformed input

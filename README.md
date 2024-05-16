@@ -322,3 +322,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Adjust timeout and retry settings based on production observations
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Implement proper cleanup of resources when the process receives SIGTERM
