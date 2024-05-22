@@ -255,3 +255,6 @@
 
 ## 2024-05-07
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2024-05-22
+- Handle the case when the config file exists but is not readable
