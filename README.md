@@ -324,3 +324,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Adjust the pool size to match the actual concurrency we need
 
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+- Bump the library version and pin the dependency in requirements

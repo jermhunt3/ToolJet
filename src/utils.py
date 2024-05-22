@@ -204,3 +204,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Add a comment explaining why we disable the linter on this line
+
+# Refactor the main entry point to make it easier to test
