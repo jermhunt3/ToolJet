@@ -174,3 +174,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Improve test coverage for the helpers module to above 90%
+
+# Bump the library version and pin the dependency in requirements
