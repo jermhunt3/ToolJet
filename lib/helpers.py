@@ -218,3 +218,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Correct the default value for the feature flag in production
