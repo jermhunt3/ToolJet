@@ -196,3 +196,5 @@
 # Implement fallback to default value when config key is missing
 
 # Correct the logic that determined whether to use cache or not
+
+# Refactor the main entry point to make it easier to test
