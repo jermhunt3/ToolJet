@@ -194,3 +194,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Implement fallback to default value when config key is missing
+
+# Correct the logic that determined whether to use cache or not
