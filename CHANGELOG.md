@@ -258,3 +258,6 @@
 
 ## 2024-05-22
 - Handle the case when the config file exists but is not readable
+
+## 2024-05-28
+- Simplify the validation flow by reusing the same schema

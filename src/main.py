@@ -176,3 +176,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Bump the library version and pin the dependency in requirements
+
+# Handle the case when the external service returns an empty list
