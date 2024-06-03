@@ -208,3 +208,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Correct the default value for the feature flag in production
+
+# Adjust the threshold so we only log when it's actually an issue
