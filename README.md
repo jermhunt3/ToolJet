@@ -328,3 +328,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Bump the library version and pin the dependency in requirements
 
 - Improve performance by caching the result of the expensive lookup
+
+- Handle connection reset by the peer without crashing the worker
