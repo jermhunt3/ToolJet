@@ -202,3 +202,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Update the example config with all available options and comments
