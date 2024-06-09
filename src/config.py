@@ -200,3 +200,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Bump the library version and pin the dependency in requirements
+
+# Update dependencies and resolve compatibility warning from pytest

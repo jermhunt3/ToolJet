@@ -330,3 +330,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Improve performance by caching the result of the expensive lookup
 
 - Handle connection reset by the peer without crashing the worker
+
+- Improve the CLI help text so it's clear how to use each option
