@@ -220,3 +220,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Correct the default value for the feature flag in production
+
+# Correct the formula used for calculating the backoff delay

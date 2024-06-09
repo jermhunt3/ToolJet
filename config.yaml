@@ -210,3 +210,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Remove the experimental feature that didn't make it into the release
+
+# Handle the case when the config file exists but is not readable
