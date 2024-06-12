@@ -264,3 +264,6 @@
 
 ## 2024-06-12
 - Adjust the batch size to reduce memory usage on large inputs
+
+## 2024-06-12
+- Refactor utils to use a single source of truth for default values

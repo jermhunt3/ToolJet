@@ -224,3 +224,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Implement request ID propagation for better tracing across services
+
+# Simplify the main loop by extracting request handling into a dedicated function

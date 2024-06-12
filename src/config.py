@@ -204,3 +204,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Update the example config with all available options and comments
+
+# Refactor the main entry point to make it easier to test
