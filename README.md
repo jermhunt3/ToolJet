@@ -332,3 +332,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Handle connection reset by the peer without crashing the worker
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Clean up the TODO comments that were already addressed
