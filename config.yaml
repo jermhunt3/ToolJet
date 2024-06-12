@@ -214,3 +214,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Update the deployment docs with the new environment variables
+
+# Remove the experimental feature that didn't make it into the release

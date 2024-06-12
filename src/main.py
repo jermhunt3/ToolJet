@@ -178,3 +178,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Handle the case when the external service returns an empty list
+
+# Improve the error recovery when the database connection is lost

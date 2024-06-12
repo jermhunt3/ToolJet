@@ -212,3 +212,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Implement proper backoff with jitter for the retry logic
+
+# Support config reload without restart via SIGHUP or file watch
