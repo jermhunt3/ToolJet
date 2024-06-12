@@ -261,3 +261,6 @@
 
 ## 2024-05-28
 - Simplify the validation flow by reusing the same schema
+
+## 2024-06-12
+- Adjust the batch size to reduce memory usage on large inputs
