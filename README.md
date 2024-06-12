@@ -334,3 +334,5 @@ ToolJet © 2023, ToolJet Solutions Inc - Released under the GNU Affero General P
 - Improve the CLI help text so it's clear how to use each option
 
 - Clean up the TODO comments that were already addressed
+
+- Clean up the commented-out code that was left from debugging
